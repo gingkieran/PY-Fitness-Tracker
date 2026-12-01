@@ -27,3 +27,6 @@ You'll be prompted for:
 
 - Only the first matching column is used, try to use the full name of the column.
 - Rows from the sheet's  with `EXAMPLE` block are included unless removed from the CSV (all data on that column will be included).
+
+![alt text](https://github.com/gingkieran/fitnesstracker/blob/main/screenshots/Screenshot%202026-12-01%20at%2014.16.48.png "screenshot1")
+![alt text](https://github.com/gingkieran/fitnesstracker/blob/main/screenshots/Screenshot%202026-12-01%20at%2014.17.19.png "screenshot2")
